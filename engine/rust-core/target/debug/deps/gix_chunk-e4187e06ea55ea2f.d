@@ -1,0 +1,11 @@
+/Users/antonio/AutoPteroBill/engine/rust-core/target/debug/deps/gix_chunk-e4187e06ea55ea2f.d: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-chunk-0.4.12/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-chunk-0.4.12/src/file/mod.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-chunk-0.4.12/src/file/decode.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-chunk-0.4.12/src/file/index.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-chunk-0.4.12/src/file/write.rs
+
+/Users/antonio/AutoPteroBill/engine/rust-core/target/debug/deps/libgix_chunk-e4187e06ea55ea2f.rlib: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-chunk-0.4.12/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-chunk-0.4.12/src/file/mod.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-chunk-0.4.12/src/file/decode.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-chunk-0.4.12/src/file/index.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-chunk-0.4.12/src/file/write.rs
+
+/Users/antonio/AutoPteroBill/engine/rust-core/target/debug/deps/libgix_chunk-e4187e06ea55ea2f.rmeta: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-chunk-0.4.12/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-chunk-0.4.12/src/file/mod.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-chunk-0.4.12/src/file/decode.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-chunk-0.4.12/src/file/index.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-chunk-0.4.12/src/file/write.rs
+
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-chunk-0.4.12/src/lib.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-chunk-0.4.12/src/file/mod.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-chunk-0.4.12/src/file/decode.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-chunk-0.4.12/src/file/index.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-chunk-0.4.12/src/file/write.rs:

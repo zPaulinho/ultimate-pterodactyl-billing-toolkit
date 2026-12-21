@@ -1,0 +1,14 @@
+/Users/antonio/AutoPteroBill/engine/rust-core/target/release/deps/serde-5ba6c9d97712066c.d: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /Users/antonio/AutoPteroBill/engine/rust-core/target/release/build/serde-98bb74230f16fe8c/out/private.rs
+
+/Users/antonio/AutoPteroBill/engine/rust-core/target/release/deps/libserde-5ba6c9d97712066c.rlib: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /Users/antonio/AutoPteroBill/engine/rust-core/target/release/build/serde-98bb74230f16fe8c/out/private.rs
+
+/Users/antonio/AutoPteroBill/engine/rust-core/target/release/deps/libserde-5ba6c9d97712066c.rmeta: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /Users/antonio/AutoPteroBill/engine/rust-core/target/release/build/serde-98bb74230f16fe8c/out/private.rs
+
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs:
+/Users/antonio/AutoPteroBill/engine/rust-core/target/release/build/serde-98bb74230f16fe8c/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/antonio/AutoPteroBill/engine/rust-core/target/release/build/serde-98bb74230f16fe8c/out

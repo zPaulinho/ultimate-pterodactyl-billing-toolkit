@@ -1,0 +1,10 @@
+/Users/antonio/AutoPteroBill/engine/rust-core/target/debug/deps/gix_config_value-3583bfe68073f5c1.d: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-config-value-0.14.12/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-config-value-0.14.12/src/boolean.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-config-value-0.14.12/src/color.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-config-value-0.14.12/src/integer.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-config-value-0.14.12/src/path.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-config-value-0.14.12/src/types.rs
+
+/Users/antonio/AutoPteroBill/engine/rust-core/target/debug/deps/libgix_config_value-3583bfe68073f5c1.rmeta: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-config-value-0.14.12/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-config-value-0.14.12/src/boolean.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-config-value-0.14.12/src/color.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-config-value-0.14.12/src/integer.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-config-value-0.14.12/src/path.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-config-value-0.14.12/src/types.rs
+
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-config-value-0.14.12/src/lib.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-config-value-0.14.12/src/boolean.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-config-value-0.14.12/src/color.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-config-value-0.14.12/src/integer.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-config-value-0.14.12/src/path.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-config-value-0.14.12/src/types.rs:

@@ -1,0 +1,28 @@
+/* HostingDeployer Theme: Obsidian Green */
+:root {
+  --hd-bg: #0B0F0E;
+  --hd-surface: #121917;
+  --hd-primary: #10B981;
+  --hd-accent: #34D399;
+  --hd-text: #ECFDF5;
+  --hd-muted: #6EE7B7;
+}
+
+body {
+  background-color: var(--hd-bg);
+  color: var(--hd-text);
+}
+
+.hd-panel-card, [class*="ContentBox"] {
+  background-color: var(--hd-surface);
+  border-color: rgba(16, 185, 129, 0.25);
+}
+
+a, .hd-accent {
+  color: var(--hd-accent);
+}
+
+button[type="submit"], .btn-primary {
+  background-color: var(--hd-primary);
+  border-color: var(--hd-primary);
+}

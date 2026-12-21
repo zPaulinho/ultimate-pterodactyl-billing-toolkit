@@ -1,0 +1,9 @@
+/Users/antonio/AutoPteroBill/engine/rust-core/target/debug/deps/system_configuration-c3444f8b8142613a.d: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/system-configuration-0.8.0/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/system-configuration-0.8.0/src/dynamic_store.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/system-configuration-0.8.0/src/network_configuration.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/system-configuration-0.8.0/src/network_reachability.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/system-configuration-0.8.0/src/preferences.rs
+
+/Users/antonio/AutoPteroBill/engine/rust-core/target/debug/deps/libsystem_configuration-c3444f8b8142613a.rmeta: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/system-configuration-0.8.0/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/system-configuration-0.8.0/src/dynamic_store.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/system-configuration-0.8.0/src/network_configuration.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/system-configuration-0.8.0/src/network_reachability.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/system-configuration-0.8.0/src/preferences.rs
+
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/system-configuration-0.8.0/src/lib.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/system-configuration-0.8.0/src/dynamic_store.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/system-configuration-0.8.0/src/network_configuration.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/system-configuration-0.8.0/src/network_reachability.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/system-configuration-0.8.0/src/preferences.rs:

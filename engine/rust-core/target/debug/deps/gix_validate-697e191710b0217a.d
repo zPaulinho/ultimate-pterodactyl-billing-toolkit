@@ -1,0 +1,11 @@
+/Users/antonio/AutoPteroBill/engine/rust-core/target/debug/deps/gix_validate-697e191710b0217a.d: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-validate-0.9.4/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-validate-0.9.4/src/reference.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-validate-0.9.4/src/tag.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-validate-0.9.4/src/submodule.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-validate-0.9.4/src/path.rs
+
+/Users/antonio/AutoPteroBill/engine/rust-core/target/debug/deps/libgix_validate-697e191710b0217a.rlib: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-validate-0.9.4/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-validate-0.9.4/src/reference.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-validate-0.9.4/src/tag.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-validate-0.9.4/src/submodule.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-validate-0.9.4/src/path.rs
+
+/Users/antonio/AutoPteroBill/engine/rust-core/target/debug/deps/libgix_validate-697e191710b0217a.rmeta: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-validate-0.9.4/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-validate-0.9.4/src/reference.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-validate-0.9.4/src/tag.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-validate-0.9.4/src/submodule.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-validate-0.9.4/src/path.rs
+
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-validate-0.9.4/src/lib.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-validate-0.9.4/src/reference.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-validate-0.9.4/src/tag.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-validate-0.9.4/src/submodule.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-validate-0.9.4/src/path.rs:

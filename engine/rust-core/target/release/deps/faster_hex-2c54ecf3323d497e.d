@@ -1,0 +1,11 @@
+/Users/antonio/AutoPteroBill/engine/rust-core/target/release/deps/faster_hex-2c54ecf3323d497e.d: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/faster-hex-0.9.0/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/faster-hex-0.9.0/src/decode.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/faster-hex-0.9.0/src/encode.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/faster-hex-0.9.0/src/error.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/faster-hex-0.9.0/src/serde.rs
+
+/Users/antonio/AutoPteroBill/engine/rust-core/target/release/deps/libfaster_hex-2c54ecf3323d497e.rlib: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/faster-hex-0.9.0/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/faster-hex-0.9.0/src/decode.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/faster-hex-0.9.0/src/encode.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/faster-hex-0.9.0/src/error.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/faster-hex-0.9.0/src/serde.rs
+
+/Users/antonio/AutoPteroBill/engine/rust-core/target/release/deps/libfaster_hex-2c54ecf3323d497e.rmeta: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/faster-hex-0.9.0/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/faster-hex-0.9.0/src/decode.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/faster-hex-0.9.0/src/encode.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/faster-hex-0.9.0/src/error.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/faster-hex-0.9.0/src/serde.rs
+
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/faster-hex-0.9.0/src/lib.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/faster-hex-0.9.0/src/decode.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/faster-hex-0.9.0/src/encode.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/faster-hex-0.9.0/src/error.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/faster-hex-0.9.0/src/serde.rs:

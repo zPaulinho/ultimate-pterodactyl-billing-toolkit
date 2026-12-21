@@ -1,0 +1,1 @@
+(dyn FnOnce() -> Pin<Box<(dyn futures::Future<Output = ()> + std::marker::Send + 'static)>> + std::marker::Send + 'static)

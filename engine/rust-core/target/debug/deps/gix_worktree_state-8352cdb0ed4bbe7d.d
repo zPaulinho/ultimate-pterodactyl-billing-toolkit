@@ -1,0 +1,9 @@
+/Users/antonio/AutoPteroBill/engine/rust-core/target/debug/deps/gix_worktree_state-8352cdb0ed4bbe7d.d: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-worktree-state-0.15.0/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-worktree-state-0.15.0/src/checkout/mod.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-worktree-state-0.15.0/src/checkout/chunk.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-worktree-state-0.15.0/src/checkout/entry.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-worktree-state-0.15.0/src/checkout/function.rs
+
+/Users/antonio/AutoPteroBill/engine/rust-core/target/debug/deps/libgix_worktree_state-8352cdb0ed4bbe7d.rmeta: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-worktree-state-0.15.0/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-worktree-state-0.15.0/src/checkout/mod.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-worktree-state-0.15.0/src/checkout/chunk.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-worktree-state-0.15.0/src/checkout/entry.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-worktree-state-0.15.0/src/checkout/function.rs
+
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-worktree-state-0.15.0/src/lib.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-worktree-state-0.15.0/src/checkout/mod.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-worktree-state-0.15.0/src/checkout/chunk.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-worktree-state-0.15.0/src/checkout/entry.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-worktree-state-0.15.0/src/checkout/function.rs:

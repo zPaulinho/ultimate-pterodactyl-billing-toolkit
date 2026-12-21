@@ -1,0 +1,115 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    name: Python ${{ matrix.python-version }} (no native engine)
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install application and test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev]"
+      - name: Run Python tests (pure-Python fallback paths)
+        run: python -m pytest tests/ -q
+      - name: Python scanner benchmark snapshot
+        run: |
+          python -m performance.benchmarks.scanner_benchmark --iterations 1 | tee scanner-benchmark.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: python-scanner-benchmark-${{ matrix.python-version }}
+          path: scanner-benchmark.json
+          if-no-files-found: error
+
+  rust:
+    name: Rust engine (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: engine/rust-core -> target
+      - name: Format check
+        working-directory: engine/rust-core
+        run: cargo fmt --all -- --check
+      - name: Clippy (warnings as errors)
+        working-directory: engine/rust-core
+        run: cargo clippy --workspace --all-targets -- -D warnings
+      - name: Rust unit and integration tests
+        working-directory: engine/rust-core
+        run: cargo test --workspace --all-targets
+      - name: Build native Python extension
+        run: python scripts/build_rust_engine.py --profile release
+      - name: Native benchmark smoke (scanner + hardware)
+        working-directory: engine/rust-core
+        run: |
+          cargo run --release -p hosting_deployer_scanner --example scanner_benchmark -- 1 | tee scanner-bench.txt
+          cargo run --release -p hosting_deployer_hardware --example hardware_benchmark -- 1 | tee hardware-bench.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rust-benchmarks-${{ matrix.os }}
+          path: |
+            engine/rust-core/scanner-bench.txt
+            engine/rust-core/hardware-bench.txt
+          if-no-files-found: error
+      - name: Install application and test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev]"
+      - name: Python tests with native engine loaded
+        run: python -m pytest tests/test_rust_engine.py tests/test_performance_optimizer.py -q
+
+  rust-audit-and-wheel:
+    name: Rust audit and maturin wheel
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: engine/rust-core -> target
+      - name: Install cargo-audit
+        uses: taiki-e/install-action@v2
+        with:
+          tool: cargo-audit
+      - name: Dependency advisory audit
+        working-directory: engine/rust-core
+        run: cargo audit
+      - name: Build extension wheel with maturin
+        uses: PyO3/maturin-action@v1
+        with:
+          command: build
+          args: --release --manifest-path engine/rust-core/python-bindings/Cargo.toml --out engine/rust-core/target/wheels
+      - name: Smoke test the built wheel
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install engine/rust-core/target/wheels/*.whl
+          python -c "import hosting_deployer_rust as m; r = m.PyScannerRunner(2, 60); print(m.__version__, r.scan('ci').os_id)"

@@ -1,0 +1,7 @@
+{
+  "name": "MyExt",
+  "description": "A MyExt extension",
+  "version": "1.0.0",
+  "author": "Test Author",
+  "type": "other"
+}

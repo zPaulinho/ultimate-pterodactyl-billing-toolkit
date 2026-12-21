@@ -1,0 +1,112 @@
+"""Performance Optimizer (Generation 2 Phase 3).
+
+Public API:
+  * Caches: CacheManager, TTLCache, ProbeCache, DependencyCache
+  * Concurrency: TaskPool, StepScheduler, ConcurrencyLimiter, TaskPriority
+  * Optimizer: PerformanceOptimizer, ResourceMonitor, BottleneckDetector,
+    InstallationProfiler, HardwareAdapter
+  * Benchmarks: BenchmarkRunner, BaselineStore, benchmark_scanners
+"""
+
+from performance.benchmarks import (
+    DEFAULT_BASELINE_PATH,
+    BaselineStore,
+    BenchmarkComparison,
+    BenchmarkResult,
+    BenchmarkRunner,
+)
+from performance.cache import (
+    CacheManager,
+    CacheProfile,
+    CacheStats,
+    DependencyCache,
+    ProbeCache,
+    TTLCache,
+)
+from performance.concurrency import (
+    ConcurrencyLimiter,
+    PoolClosedError,
+    QuotaExceededError,
+    ResourceCost,
+    ResourceQuota,
+    ResourceUsage,
+    SchedulerCycleError,
+    SchedulerError,
+    SchedulerReport,
+    Step,
+    StepResult,
+    StepScheduler,
+    StepStatus,
+    TaskPool,
+    TaskPoolStats,
+    TaskPriority,
+    run_steps,
+)
+from performance.optimizer import (
+    Bottleneck,
+    BottleneckDetector,
+    BottleneckReport,
+    BottleneckSeverity,
+    BottleneckThresholds,
+    HardwareAdapter,
+    HardwareProfile,
+    InstallationProfiler,
+    OptimizerSummary,
+    PerformanceOptimizer,
+    ProfileComparison,
+    ProfileReport,
+    ResourceMonitor,
+    ResourceSnapshot,
+    StepTiming,
+)
+from performance.rust_bridge import RUST_AVAILABLE, RustInfo, get_rust_module, rust_info
+
+__all__ = [
+    "DEFAULT_BASELINE_PATH",
+    "BaselineStore",
+    "BenchmarkComparison",
+    "BenchmarkResult",
+    "BenchmarkRunner",
+    "CacheManager",
+    "CacheProfile",
+    "CacheStats",
+    "DependencyCache",
+    "ProbeCache",
+    "TTLCache",
+    "ConcurrencyLimiter",
+    "PoolClosedError",
+    "QuotaExceededError",
+    "ResourceCost",
+    "ResourceQuota",
+    "ResourceUsage",
+    "SchedulerCycleError",
+    "SchedulerError",
+    "SchedulerReport",
+    "Step",
+    "StepResult",
+    "StepScheduler",
+    "StepStatus",
+    "TaskPool",
+    "TaskPoolStats",
+    "TaskPriority",
+    "run_steps",
+    "Bottleneck",
+    "BottleneckDetector",
+    "BottleneckReport",
+    "BottleneckSeverity",
+    "BottleneckThresholds",
+    "HardwareAdapter",
+    "HardwareProfile",
+    "InstallationProfiler",
+    "OptimizerSummary",
+    "PerformanceOptimizer",
+    "ProfileComparison",
+    "ProfileReport",
+    "ResourceMonitor",
+    "ResourceSnapshot",
+    "StepTiming",
+    "RUST_AVAILABLE",
+    "RustInfo",
+    "get_rust_module",
+    "rust_info",
+]

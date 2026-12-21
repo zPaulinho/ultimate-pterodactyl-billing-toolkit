@@ -1,0 +1,16 @@
+{
+  "name": "vendor/CliExt",
+  "description": "A CliExt Paymenter extension",
+  "type": "library",
+  "authors": [
+    {
+      "name": "Author"
+    }
+  ],
+  "require": {},
+  "autoload": {
+    "psr-4": {
+      "Paymenter\\\\Extensions\\\\Others\\\\CliExt\\\\": "."
+    }
+  }
+}

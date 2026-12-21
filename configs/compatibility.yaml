@@ -1,0 +1,124 @@
+# Verified Compatibility Matrix
+# Grounded in research/pterodactyl/compatibility/README.md, research/paymenter/installation/README.md,
+# research/pterodactyl/wings/README.md, and research/databases/README.md (verified 2026-12-18).
+
+targets:
+  pterodactyl_v1:
+    display_name: "Pterodactyl Panel v1.x"
+    latest_known_release: "1.12.0"
+    supported_os:
+      ubuntu: ["22.04", "24.04"]
+      debian: ["11", "12", "13"]
+      rhel: ["8", "9"]
+      rocky: ["8", "9"]
+      almalinux: ["8", "9"]
+    docker_only_os: ["fedora"]
+    php:
+      supported_versions: ["8.2", "8.3"]
+      required_extensions:
+        - cli
+        - openssl
+        - gd
+        - mysql
+        - pdo
+        - mbstring
+        - tokenizer
+        - bcmath
+        - xml
+        - curl
+        - zip
+        - fpm
+    databases:
+      mariadb_min: "10.2"
+      mysql_min: "5.7.22"
+      unsupported: ["postgresql", "sqlite"]
+    redis_required: true
+    min_ram_mb: 1024
+    min_disk_gb: 5
+    supported_architectures: ["x86_64", "amd64", "aarch64", "arm64"]
+
+  pterodactyl_v2:
+    display_name: "Pterodactyl Panel v2.0"
+    latest_known_release: "2.0.0"
+    supported_os:
+      ubuntu: ["22.04", "24.04", "26.04"]
+      debian: ["12", "13"]
+    docker_only_os: ["rhel", "rocky", "almalinux", "fedora"]
+    php:
+      supported_versions: ["8.3", "8.4"]
+      required_extensions:
+        - cli
+        - openssl
+        - gd
+        - mysql
+        - pdo
+        - mbstring
+        - tokenizer
+        - bcmath
+        - xml
+        - curl
+        - zip
+        - intl
+        - fpm
+    databases:
+      mariadb_min: "10.11"
+      mysql_min: "8.0"
+      unsupported: ["postgresql", "sqlite"]
+    redis_required: true
+    min_ram_mb: 1536
+    min_disk_gb: 8
+    supported_architectures: ["x86_64", "amd64", "aarch64", "arm64"]
+
+  wings:
+    display_name: "Pterodactyl Wings Daemon"
+    latest_known_release: "1.13.6"
+    supported_os:
+      ubuntu: ["22.04", "24.04", "26.04"]
+      debian: ["11", "12", "13"]
+      rhel: ["8", "9"]
+      rocky: ["8", "9"]
+      almalinux: ["8", "9"]
+    docker_only_os: ["fedora"]
+    supported_virtualization: ["none", "kvm", "vmware", "xen", "microsoft", "amazon", "qemu"]
+    unsupported_virtualization: ["openvz", "virtuozzo", "lxc"]
+    kernel_swap_builtin_min: "6.1"
+    docker_required: true
+    required_ports: [8080, 2022]
+    min_ram_mb: 1024
+    min_disk_gb: 10
+    supported_architectures: ["x86_64", "amd64", "aarch64", "arm64"]
+
+  paymenter:
+    display_name: "Paymenter Billing & Storefront"
+    latest_known_release: "1.6.1"
+    supported_os:
+      ubuntu: ["22.04", "24.04"]
+      debian: ["11", "12", "13"]
+      centos: ["8", "9"]
+      rhel: ["8", "9"]
+      rocky: ["8", "9"]
+      almalinux: ["8", "9"]
+    docker_only_os: ["fedora"]
+    php:
+      supported_versions: ["8.3"]
+      required_extensions:
+        - common
+        - cli
+        - gd
+        - mysql
+        - mbstring
+        - bcmath
+        - xml
+        - fpm
+        - curl
+        - zip
+        - intl
+        - redis
+    databases:
+      mariadb_min: "10.11"
+      mysql_min: "8.0"
+      unsupported: ["sqlite"]
+    redis_required: true
+    min_ram_mb: 1024
+    min_disk_gb: 5
+    supported_architectures: ["x86_64", "amd64", "aarch64", "arm64"]

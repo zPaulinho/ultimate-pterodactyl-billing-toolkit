@@ -1,0 +1,16 @@
+{
+  "name": "vendor/MyExt",
+  "description": "A MyExt Paymenter extension",
+  "type": "library",
+  "authors": [
+    {
+      "name": "Test Author"
+    }
+  ],
+  "require": {},
+  "autoload": {
+    "psr-4": {
+      "Paymenter\\\\Extensions\\\\Others\\\\MyExt\\\\": "."
+    }
+  }
+}

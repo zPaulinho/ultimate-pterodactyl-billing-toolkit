@@ -1,0 +1,28 @@
+/* HostingDeployer Theme: Purple Night */
+:root {
+  --hd-bg: #0D0914;
+  --hd-surface: #171126;
+  --hd-primary: #9333EA;
+  --hd-accent: #C084FC;
+  --hd-text: #FAF5FF;
+  --hd-muted: #D8B4FE;
+}
+
+body {
+  background-color: var(--hd-bg);
+  color: var(--hd-text);
+}
+
+.hd-panel-card, [class*="ContentBox"] {
+  background-color: var(--hd-surface);
+  border-color: rgba(147, 51, 234, 0.28);
+}
+
+a, .hd-accent {
+  color: var(--hd-accent);
+}
+
+button[type="submit"], .btn-primary {
+  background-color: var(--hd-primary);
+  border-color: var(--hd-primary);
+}

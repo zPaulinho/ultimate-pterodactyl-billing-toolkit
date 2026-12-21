@@ -1,0 +1,11 @@
+/Users/antonio/AutoPteroBill/engine/rust-core/target/release/deps/gix_url-265b0daafecae4e3.d: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-url-0.28.2/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-url-0.28.2/src/expand_path.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-url-0.28.2/src/scheme.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-url-0.28.2/src/impls.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-url-0.28.2/src/parse.rs
+
+/Users/antonio/AutoPteroBill/engine/rust-core/target/release/deps/libgix_url-265b0daafecae4e3.rlib: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-url-0.28.2/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-url-0.28.2/src/expand_path.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-url-0.28.2/src/scheme.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-url-0.28.2/src/impls.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-url-0.28.2/src/parse.rs
+
+/Users/antonio/AutoPteroBill/engine/rust-core/target/release/deps/libgix_url-265b0daafecae4e3.rmeta: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-url-0.28.2/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-url-0.28.2/src/expand_path.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-url-0.28.2/src/scheme.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-url-0.28.2/src/impls.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-url-0.28.2/src/parse.rs
+
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-url-0.28.2/src/lib.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-url-0.28.2/src/expand_path.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-url-0.28.2/src/scheme.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-url-0.28.2/src/impls.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-url-0.28.2/src/parse.rs:

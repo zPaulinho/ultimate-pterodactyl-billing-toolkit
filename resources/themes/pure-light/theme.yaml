@@ -1,0 +1,16 @@
+id: pure-light
+name: "Pure Light"
+version: "1.0.0"
+author: "HostingDeployer"
+description: "Clean high-legibility light theme with slate surfaces and indigo accents."
+supported_panel_versions: ["v1", "v2"]
+preview_image: "preview.svg"
+css_file: "theme.css"
+colors:
+  background: "#F8FAFC"
+  surface: "#FFFFFF"
+  primary: "#4F46E5"
+  accent: "#6366F1"
+  text: "#0F172A"
+  muted: "#64748B"
+compatibility_notes: "Uses CSS custom properties and isolated overlay rules; safe for Panel v1 and v2."

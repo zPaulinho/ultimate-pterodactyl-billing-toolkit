@@ -1,0 +1,10 @@
+/Users/antonio/AutoPteroBill/engine/rust-core/target/release/deps/gix_submodule-554f4318bb802281.d: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-submodule-0.16.0/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-submodule-0.16.0/src/access.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-submodule-0.16.0/src/config.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-submodule-0.16.0/src/is_active_platform.rs
+
+/Users/antonio/AutoPteroBill/engine/rust-core/target/release/deps/libgix_submodule-554f4318bb802281.rlib: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-submodule-0.16.0/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-submodule-0.16.0/src/access.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-submodule-0.16.0/src/config.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-submodule-0.16.0/src/is_active_platform.rs
+
+/Users/antonio/AutoPteroBill/engine/rust-core/target/release/deps/libgix_submodule-554f4318bb802281.rmeta: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-submodule-0.16.0/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-submodule-0.16.0/src/access.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-submodule-0.16.0/src/config.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-submodule-0.16.0/src/is_active_platform.rs
+
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-submodule-0.16.0/src/lib.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-submodule-0.16.0/src/access.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-submodule-0.16.0/src/config.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-submodule-0.16.0/src/is_active_platform.rs:

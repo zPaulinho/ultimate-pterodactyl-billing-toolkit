@@ -1,0 +1,20 @@
+[package]
+name = "hosting_deployer_rust"
+version = "0.1.0"
+edition = "2021"
+description = "Python bindings for Hosting Deployer Rust core"
+license = "MIT"
+
+[lib]
+name = "hosting_deployer_rust"
+crate-type = ["cdylib"]
+
+[dependencies]
+hosting_deployer_scanner = { path = "../scanner" }
+hosting_deployer_hardware = { path = "../hardware" }
+hosting_deployer_concurrent = { path = "../concurrent" }
+pyo3 = { version = "0.22", features = ["extension-module", "abi3-py311"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.38", features = ["rt-multi-thread", "macros"] }
+thiserror = "1.0"

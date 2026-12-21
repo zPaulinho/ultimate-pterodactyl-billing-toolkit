@@ -1,0 +1,16 @@
+id: midnight-blue
+name: "Midnight Blue"
+version: "1.0.0"
+author: "HostingDeployer"
+description: "Deep navy infrastructure theme with electric cyan-blue highlights."
+supported_panel_versions: ["v1", "v2"]
+preview_image: "preview.svg"
+css_file: "theme.css"
+colors:
+  background: "#090D16"
+  surface: "#111827"
+  primary: "#3B82F6"
+  accent: "#60A5FA"
+  text: "#F8FAFC"
+  muted: "#93C5FD"
+compatibility_notes: "Uses CSS custom properties and isolated overlay rules; safe for Panel v1 and v2."

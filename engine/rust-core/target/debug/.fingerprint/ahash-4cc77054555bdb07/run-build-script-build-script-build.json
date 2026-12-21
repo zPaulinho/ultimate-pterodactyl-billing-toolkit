@@ -1,0 +1,1 @@
+{"rustc":15660806296293705835,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[4604673051060100975,"build_script_build",false,3070872657621772900]],"local":[{"RerunIfChanged":{"output":"debug/build/ahash-4cc77054555bdb07/output","paths":["build.rs"]}}],"rustflags":[],"config":0,"compile_kind":0}

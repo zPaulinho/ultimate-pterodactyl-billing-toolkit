@@ -1,0 +1,16 @@
+id: purple-night
+name: "Purple Night"
+version: "1.0.0"
+author: "HostingDeployer"
+description: "Amethyst dark theme tailored for gaming hosting storefronts and panels."
+supported_panel_versions: ["v1", "v2"]
+preview_image: "preview.svg"
+css_file: "theme.css"
+colors:
+  background: "#0D0914"
+  surface: "#171126"
+  primary: "#9333EA"
+  accent: "#C084FC"
+  text: "#FAF5FF"
+  muted: "#D8B4FE"
+compatibility_notes: "Uses CSS custom properties and isolated overlay rules; safe for Panel v1 and v2."

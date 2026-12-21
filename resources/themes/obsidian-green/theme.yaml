@@ -1,0 +1,16 @@
+id: obsidian-green
+name: "Obsidian Green"
+version: "1.0.0"
+author: "HostingDeployer"
+description: "High-contrast obsidian dark theme with emerald green accents."
+supported_panel_versions: ["v1", "v2"]
+preview_image: "preview.svg"
+css_file: "theme.css"
+colors:
+  background: "#0B0F0E"
+  surface: "#121917"
+  primary: "#10B981"
+  accent: "#34D399"
+  text: "#ECFDF5"
+  muted: "#6EE7B7"
+compatibility_notes: "Uses CSS custom properties and isolated overlay rules; safe for Panel v1 and v2."

@@ -1,0 +1,14 @@
+/Users/antonio/AutoPteroBill/engine/rust-core/target/release/deps/thiserror-fceaa98c55068caa.d: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/aserror.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/display.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/var.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/private.rs /Users/antonio/AutoPteroBill/engine/rust-core/target/release/build/thiserror-57a5dfd35113e679/out/private.rs
+
+/Users/antonio/AutoPteroBill/engine/rust-core/target/release/deps/libthiserror-fceaa98c55068caa.rlib: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/aserror.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/display.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/var.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/private.rs /Users/antonio/AutoPteroBill/engine/rust-core/target/release/build/thiserror-57a5dfd35113e679/out/private.rs
+
+/Users/antonio/AutoPteroBill/engine/rust-core/target/release/deps/libthiserror-fceaa98c55068caa.rmeta: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/aserror.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/display.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/var.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/private.rs /Users/antonio/AutoPteroBill/engine/rust-core/target/release/build/thiserror-57a5dfd35113e679/out/private.rs
+
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/lib.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/aserror.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/display.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/var.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/private.rs:
+/Users/antonio/AutoPteroBill/engine/rust-core/target/release/build/thiserror-57a5dfd35113e679/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/antonio/AutoPteroBill/engine/rust-core/target/release/build/thiserror-57a5dfd35113e679/out

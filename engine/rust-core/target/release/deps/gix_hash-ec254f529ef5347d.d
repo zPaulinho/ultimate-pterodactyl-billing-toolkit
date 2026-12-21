@@ -1,0 +1,11 @@
+/Users/antonio/AutoPteroBill/engine/rust-core/target/release/deps/gix_hash-ec254f529ef5347d.d: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-hash-0.15.1/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-hash-0.15.1/src/oid.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-hash-0.15.1/src/object_id.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-hash-0.15.1/src/prefix.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-hash-0.15.1/src/kind.rs
+
+/Users/antonio/AutoPteroBill/engine/rust-core/target/release/deps/libgix_hash-ec254f529ef5347d.rlib: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-hash-0.15.1/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-hash-0.15.1/src/oid.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-hash-0.15.1/src/object_id.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-hash-0.15.1/src/prefix.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-hash-0.15.1/src/kind.rs
+
+/Users/antonio/AutoPteroBill/engine/rust-core/target/release/deps/libgix_hash-ec254f529ef5347d.rmeta: /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-hash-0.15.1/src/lib.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-hash-0.15.1/src/oid.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-hash-0.15.1/src/object_id.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-hash-0.15.1/src/prefix.rs /Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-hash-0.15.1/src/kind.rs
+
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-hash-0.15.1/src/lib.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-hash-0.15.1/src/oid.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-hash-0.15.1/src/object_id.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-hash-0.15.1/src/prefix.rs:
+/Users/antonio/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gix-hash-0.15.1/src/kind.rs:

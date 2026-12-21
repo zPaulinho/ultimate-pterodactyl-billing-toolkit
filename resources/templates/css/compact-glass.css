@@ -1,0 +1,5 @@
+/* Preset: Compact Rounded Glass Cards */
+.hd-panel-card, [class*="ContentBox"] {
+  border-radius: 0.75rem;
+  backdrop-filter: blur(8px);
+}

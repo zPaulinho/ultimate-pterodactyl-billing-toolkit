@@ -1,0 +1,28 @@
+/* HostingDeployer Theme: Midnight Blue */
+:root {
+  --hd-bg: #090D16;
+  --hd-surface: #111827;
+  --hd-primary: #3B82F6;
+  --hd-accent: #60A5FA;
+  --hd-text: #F8FAFC;
+  --hd-muted: #93C5FD;
+}
+
+body {
+  background-color: var(--hd-bg);
+  color: var(--hd-text);
+}
+
+.hd-panel-card, [class*="ContentBox"] {
+  background-color: var(--hd-surface);
+  border-color: rgba(59, 130, 246, 0.25);
+}
+
+a, .hd-accent {
+  color: var(--hd-accent);
+}
+
+button[type="submit"], .btn-primary {
+  background-color: var(--hd-primary);
+  border-color: var(--hd-primary);
+}

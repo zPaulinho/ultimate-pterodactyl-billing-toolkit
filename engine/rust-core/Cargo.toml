@@ -1,0 +1,38 @@
+[workspace]
+resolver = "2"
+members = [
+    "scanner",
+    "hardware",
+    "concurrent",
+    "python-bindings",
+]
+
+[workspace.dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.38", features = ["full", "rt-multi-thread", "macros"] }
+thiserror = "1.0"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+sysinfo = "0.30"
+gix = "0.68"
+reqwest = { version = "0.12", features = ["json", "rustls-tls"] }
+bytes = "1.5"
+futures = "0.3"
+parking_lot = "0.12"
+dashmap = "5.5"
+lru = "0.10"
+pyo3 = { version = "0.22", features = ["extension-module", "abi3-py311"] }
+maturin = "1.7"
+petgraph = "0.6"
+async-trait = "0.1"
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = 3
+strip = true
+
+[profile.dev]
+opt-level = 0
+debug = true

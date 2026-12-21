@@ -1,0 +1,28 @@
+/* HostingDeployer Theme: Pure Light */
+:root {
+  --hd-bg: #F8FAFC;
+  --hd-surface: #FFFFFF;
+  --hd-primary: #4F46E5;
+  --hd-accent: #6366F1;
+  --hd-text: #0F172A;
+  --hd-muted: #64748B;
+}
+
+body {
+  background-color: var(--hd-bg);
+  color: var(--hd-text);
+}
+
+.hd-panel-card, [class*="ContentBox"] {
+  background-color: var(--hd-surface);
+  border-color: rgba(79, 70, 229, 0.2);
+}
+
+a, .hd-accent {
+  color: var(--hd-accent);
+}
+
+button[type="submit"], .btn-primary {
+  background-color: var(--hd-primary);
+  border-color: var(--hd-primary);
+}
